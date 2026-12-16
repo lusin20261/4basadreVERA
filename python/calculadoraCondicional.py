@@ -26,20 +26,20 @@ while True:
         num1 = int (num1)
         num2 = input  ("Ingresa el segundo número: ")
         num2 = int (num2)
-        print ("El resultado de la resta es:",num1 + num2 )
+        print ("El resultado de la resta es:",num1 - num2 )
 
     elif opcion =="3":
         num1 = input ("Ingresa el primer número: ")
         num1 = int (num1) 
         num2 = input ("Ingresa el segundo número: ")
         num2 = int (num2)
-        print ("El resultado de la multiplicación es:",num1 + num2 )
+        print ("El resultado de la multiplicación es:",num1 * num2 )
     elif opcion =="4":
         num1 = input ("Ingresa el primer número: ")
         num1 = int (num1)
         num2 = input ("Ingresa el segundo número: ")
         num2 = int (num2)
-        print ("El resultado de la divición es:",num1 + num2 )
+        print ("El resultado de la divición es:",num1 / num2 )
     elif opcion =="5":
         print ("¡gracias por usar la calculadora!")
         break
@@ -49,7 +49,7 @@ while True:
 
 
 print ("----------------------------------------")
-print ("             HASTA PRONTO GRACIAS!") 
+print ("             !HASTA PRONTO GRACIAS!") 
 print ("----------------------------------------")
 
 
